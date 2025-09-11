@@ -1,17 +1,10 @@
-# CCPS 844 Data Mining Project
+# Data Mining Project
 
-Welcome to the CCPS 844 Data Mining project repository.
+Welcome to the Data Mining project repository.
 
 ## Project Overview
 
-This repository contains code, data, and documentation for the final project as part of the CCPS 844 Data Mining course at TMU.
-
-## Getting Started
-
-Clone this repository to your local machine:
-```bash
-git clone https://github.com/Scyth1a/DataMiningProject.git
-```
+This repository contains code, data, and documentation for a project on analyzing poll data collected in Canada. 
 
 ## Files
 
@@ -23,6 +16,4 @@ git clone https://github.com/Scyth1a/DataMiningProject.git
 
 - Scyth1a
 
-## License
 
-(Add license information if applicable)
