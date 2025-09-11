@@ -13,12 +13,11 @@ Clone this repository to your local machine:
 git clone https://github.com/Scyth1a/DataMiningProject.git
 ```
 
-## Project Structure
+## Files
 
-- `/data` - Datasets and raw data files.
-- `/src` - Source code for data analysis and modeling.
-- `/notebooks` - Jupyter notebooks and exploratory analyses.
-- `/docs` - Additional documentation.
+- Project -- The Jupyter Notebook file of the entire project. Open this to run it. 
+- FinalProject -- A PDF of the project. Essentially a screenshot of the Jupyter Notebook file after it's been run. 
+- Polls Data -- The data that the project is analyzing. 
 
 ## Contributors
 
